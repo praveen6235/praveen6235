@@ -10,7 +10,7 @@
 
 ## 🧠 About Me
 
-* 🎓 3rd Year Data Science Engineering Student
+* 🎓 Computer Science and Engineering Student
 * 💡 Strong interest in **Data Analysis, Full Stack Development & Problem Solving**
 * 📊 Experienced in working with real-world datasets and building dashboards
 * 🧠 Practicing **Data Structures & Algorithms (DSA)** for placements
