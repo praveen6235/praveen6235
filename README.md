@@ -1,17 +1,20 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=25&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B,+I'm+Bollam+Praveen;Backend+Developer;Full+Stack+Developer;Software+Developer;DevOps+%26+Cloud+Enthusiast;Open+to+Internship+Opportunities" />
-</p><h3 align="center">🚀 Backend Developer | Full Stack Developer | Software Developer</h3>
-<h4 align="center">Java • Spring Boot • MERN • REST APIs • AWS • DevOps</h4><p align="center">
+</p><h3 align="center">Backend Developer | Full Stack Developer | Software Developer</h3><p align="center">
+  <strong>Java • Spring Boot • MERN • REST APIs • AWS • DevOps</strong>
+</p><p align="center">
   <img src="https://komarev.com/ghpvc/?username=praveen6235&label=Profile%20Views&color=00F7FF&style=flat" />
-</p>🧠 About Me
-- 🎓 Computer Science and Engineering student at Lovely Professional University.
-- 💻 Aspiring Backend Developer, Full Stack Developer and Software Developer.
-- ⚙️ Interested in building backend services, REST APIs and full-stack applications.
-- ☕ Working with Java, Spring Boot, JavaScript and MERN stack technologies.
-- ☁️ Hands-on project experience with AWS, Docker, Kubernetes, Terraform and CI/CD.
-- 🔧 Experienced in developing RESTful APIs, authentication systems and database-driven applications.
-- 🧩 Practicing Data Structures & Algorithms and strengthening problem-solving skills.
-- 🤝 Actively looking for Backend Development, Full Stack Development and Software Engineering internship opportunities.
+</p>👨‍💻 About Me
+<p>
+  I'm a Computer Science and Engineering student at <strong>Lovely Professional University</strong>, passionate about designing, developing and deploying practical software solutions.
+</p><p>
+  I enjoy working across the development lifecycle — from building backend services and REST APIs to creating full-stack applications and exploring cloud infrastructure and automation.
+</p>- 💻 Development: Building applications with Java, Spring Boot, React, Node.js and Express.js.
+- ⚙️ Backend: Interested in API development, authentication, database integration and reliable application design.
+- ☁️ Cloud & DevOps: Working with AWS, Docker, Kubernetes, Terraform and CI/CD tools.
+- 🧩 Problem Solving: Practicing Data Structures & Algorithms and strengthening core computer science fundamentals.
+- 🚀 Currently focused on: Improving my backend and full-stack development skills through hands-on projects.
+- 🤝 Open to: Backend Developer, Full Stack Developer and Software Developer internship opportunities.
 🛠️ Technical Skills
 💻 Programming Languages
 <p>
@@ -60,19 +63,27 @@ DevOps Concepts: CI/CD, Infrastructure as Code (IaC), Containerization, Monitori
   <img src="https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux&logoColor=white" />
 </p>🚀 Featured Projects
-1. Turf Booking System
-Tech Stack: MERN Stack, JWT, Google OAuth, AWS, Terraform, Docker, Kubernetes, Prometheus, Grafana
-- Developed a full-stack turf booking application with separate User and Admin workflows.
+🏟️ 1. Turf Booking System
+<p>
+  <strong>A full-stack booking platform designed to simplify turf reservation workflows for users and administrators.</strong>
+</p>Tech Stack: MERN Stack, MongoDB Atlas, JWT, Google OAuth, Cloudinary, AWS, Terraform, Docker, Kubernetes, Prometheus, Grafana
+
+Key Features & Contributions
+- Developed separate User and Admin workflows for managing turf bookings.
 - Implemented JWT and Google OAuth authentication with role-based access control.
-- Designed and integrated RESTful APIs for image upload, storage and delivery using Cloudinary and Multer.
-- Integrated MongoDB Atlas with Mongoose for database management.
+- Designed RESTful APIs and integrated image upload, storage and delivery using Cloudinary and Multer.
+- Connected MongoDB Atlas with Mongoose for application data management.
 - Automated AWS infrastructure provisioning using Terraform (Infrastructure as Code).
 - Containerized application services using Docker and worked with Kubernetes deployment.
 - Integrated Prometheus, Grafana and CloudWatch for application and infrastructure monitoring.
 - Followed Agile/Scrum practices and Jira sprint planning.
-2. FIXIT – Service Booking Platform
-Tech Stack: MERN Stack, JWT, bcrypt, Multer, Docker, Kubernetes, Jenkins, GitHub Actions
-- Built a full-stack service-booking platform with User, Provider and Admin dashboards.
+🛠️ 2. FIXIT – Service Booking Platform
+<p>
+  <strong>A service-booking application that connects users, service providers and administrators through role-based workflows.</strong>
+</p>Tech Stack: MERN Stack, JWT, bcrypt, Multer, Docker, Kubernetes, Jenkins, GitHub Actions, Prometheus, Grafana
+
+Key Features & Contributions
+- Built role-based dashboards for Users, Providers and Admins.
 - Implemented secure REST API authentication using JWT and bcrypt password hashing.
 - Developed application workflows and third-party image upload functionality.
 - Configured CI/CD pipelines using Jenkins and GitHub Actions.
@@ -130,7 +141,7 @@ CGPA: 7.30
     <img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=vercel" />
   </a>
 </p><p align="center">
-  📧 <b>Email:</b> praveenbollam9550@gmail.com
+  📧 <strong>Email:</strong> praveenbollam9550@gmail.com
 </p><p align="center">
   ⭐ "Build. Automate. Deploy. Improve. Repeat."
 </p>
